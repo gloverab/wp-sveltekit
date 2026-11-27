@@ -26,40 +26,42 @@
   >
   <div class="bg-white w-full border-1 shadow-sm p-2.5 flex flex-col space-y-2">
     <p class="bio-text">
-      Weird Phishes is exactly what it sounds like - the iconic melancholy rock
-      songs of Radiohead completely reborn as danceable, crunchy jams. With
-      full-album performances, unexpected mashups, and gluey funk-driven
-      improvisation, their jam-heavy take on alt-rock classics has sparked an
-      unexpected energy in audiences across the northeast. Cleverly avoiding the
-      "tribute" trope, Weird Phishes continues to push the envelope of what a
-      mashup band can be, delivering performances that need to be experienced in
-      order to believe.
+      Weird Phishes mashes up Radiohead and Phish to deliver an inventive live
+      music experience like no other. With full-album performances, unexpected
+      mashups, and gluey funk-driven improvisation, their jam-heavy take on
+      alt-rock classics has sparked an unexpected energy in audiences across the
+      northeast. Cleverly avoiding the "tribute" trope, Weird Phishes injects
+      completely new emotion in familiar material by merging the iconic
+      melancholy rock of Radiohead with the spirit, humor, and improvisational
+      nature of Phish.
     </p>
     <p class="bio-text">
-      A quick glance at the band’s social media gives a glimpse into why this
-      unlikely mashup proves worthwhile. “Bought tickets on a whim because I
-      love both bands, had wanted to check out the club, and thought it would be
-      amusing. I was not expecting such incredible musicianship and thought that
-      had gone into their set...it was one of the best shows I’ve seen in
-      years.” Said one user. “Clean, creative mashups of a favorite album and
-      great Phish selections. Great energy.” says another. “Impossibly excellent
-      show.”
+      The band has earned praise from Live for Live Music, who called their
+      performance a “highlight reel of tension-and-release and upending
+      expectations,” while fans rave about the performances online. “Bought
+      tickets on a whim because I love both bands, had wanted to check out the
+      club, and thought it would be amusing. I was not expecting such incredible
+      musicianship and thought that had gone into their set...it was one of the
+      best shows I’ve seen in years.” Said one user. “Clean, creative mashups of
+      a favorite album and great Phish selections. Great energy.” says another.
+      “Impossibly excellent show.”
     </p>
     <p class="bio-text">
-      In July 2019, Weird Phishes solidified their place in the New England jam
-      community, playing back-to-back afterparties after Phish’s performances at
-      Fenway Park. With a growing fanbase and an ever-changing setlist, the band
-      continued their breakout year with a fall run to the midwest. In a weird
-      bout of poetic justice, Weird Phishes was the last band to play at
-      northeast jam-staple venue Nectar's before the coronavirus pandemic of
-      2020.
+      Formed in 2019, Weird Phishes quickly solidified their place in the New
+      England jam community. In addition to multiple headlining performances at
+      jam-staple venues like Nectar’s, Brooklyn Bowl, Park City Music Hall, and
+      Paradise Rock Club, they’ve also hosted a wealth of Phish afterparties,
+      including back-to-back Fenway nights in both 2019 and 2026 and a
+      performance at NYC’s Sony Hall.
     </p>
     <p class="bio-text">
-      When live music came back in 2021, Weird Phishes returned with a force.
-      The band made its triumphant return with a headlining performance at the
-      inaugural Safe and Soundz festival, and took a victory lap with
-      appearances across the northeast at Circus of Life Festival and a sold-out
-      performance to christen Boston's newest venue, Aeronaut Cannery.
+      The band has been busy couple of years, span from career-spanning freeform
+      mashup shows to full-album deep dives, reimagining classics like “Ok
+      Computer,” “Kid A,” and “In Rainbows,” and in true Phish fashion, no two
+      setlists have ever matched. Live For Live Music may have said it best -
+      “While the hybrid cover band thing has been done before, the way Weird
+      Phishes combines their two sources of inspiration is both imaginative and
+      principled.”
     </p>
   </div>
 
@@ -89,10 +91,10 @@
         class="flex justify-around items-start space-x-4 flex-col items-center space-y-8 md:flex-row md:space-y-0"
       >
         <BandMember
-          name="Pat Pingeton"
+          name="Jordan Fairless"
           instrument="Bass Guitar"
-          img="https://www.dropbox.com/s/1chq1gyc75s844f/pat.jpg?raw=1"
-          description="Pat Pingeton is an in-demand bassist and personality alike. He also plays with Booty Giuliani, 73 Duster, Mike Morrissey, and a slew of other artists throughout the northeast. One would be remiss if they failed to mention his Bernese Mountain Dog, Mr. Jibbers, the inarguable heart and soul of Weird Phishes."
+          img="https://www.dropbox.com/scl/fi/rgo4t1kboucs3fhpdiv14/jordan-fairless-studio-2-2026-1200x1200.webp?rlkey=y703bw7m84axy8flphhpvn906&raw=1"
+          description="Jordan Fairless is a bassist as well as a pioneer in DIY touring and production. He is the former bassist and co-founding member of Spafford and currently writes and records with his new project, Big Deep. Jordan is the newest member of Weird Phishes, arriving in summer 2026 and helping bring the band to new heights ever since."
         />
         <BandMember
           name="PJ Holaday"
