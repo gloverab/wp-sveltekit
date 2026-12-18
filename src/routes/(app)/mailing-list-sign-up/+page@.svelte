@@ -7,8 +7,8 @@
   let showMailingList = $state(false);
   let hasCompletedPreviously = $state(false);
 
-  let speed = $state(35);
-  let lineSpeed = $state(200);
+  let speed = $state(25);
+  let lineSpeed = $state(100);
 
   const aText = new Array(
     "We are happy to be here, and thankful you decided to spend your evening with us. We have a quick favor to ask.",
